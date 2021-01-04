@@ -1,1 +1,1 @@
-![](C:\Users\Tomas\OneDrive\Imágenes\Capturas de pantalla)
+![](https://drive.google.com/file/d/1dDl7eODSxkA38B3fwm0lIuwaRl3tE5OG/view?usp=sharing)
