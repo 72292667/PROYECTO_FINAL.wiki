@@ -4,4 +4,8 @@ Delivery Andahuaylas, nace de la idea de poder mejorar la atención a los client
 
 PLANIFICACIÓN:
 
-EL trabajo lo realizare con php y mysql, con los scripts y formularios aprendidos en la asignatura de programación web y el diagrama de la base de datos estoy ya terminando. 
+EL trabajo lo realizare con php y mysql, con los scripts y formularios aprendidos en la asignatura de programación web y el diagrama de la base de datos estoy ya terminando.
+
+DIAGRAMA BD ENTIDAD RELACIÓN 
+
+![](https://drive.google.com/file/d/1dDl7eODSxkA38B3fwm0lIuwaRl3tE5OG/view?usp=sharing) 
